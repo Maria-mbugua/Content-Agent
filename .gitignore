@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+.DS_Store
+
+# Virtual Environment
+venv/
+__pycache__/
+*.pyc
+
+# Environment Variables (CRITICAL: Never commit these)
+.env
+
+# Database
+*.db
+
+# Build output
+dist/
+build/
